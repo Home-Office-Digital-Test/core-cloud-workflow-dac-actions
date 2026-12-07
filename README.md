@@ -4,3 +4,5 @@ Reusable GitHub Actions workflows for docs-as-code publishing.
 Some bug fixing
 
 More fixing
+
+New feature woo
