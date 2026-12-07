@@ -16,6 +16,9 @@ changelog:
       labels:
         - minor
         - enhancement
-    - title: Fixes and Other Changes
+    - title: Bug Fixing 🐛
+      labels:
+        - bug
+    - title: Other Changes
       labels:
         - "*"
