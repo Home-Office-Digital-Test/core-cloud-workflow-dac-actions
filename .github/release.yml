@@ -3,7 +3,6 @@
 changelog:
   exclude:
     labels:
-      - skip-release
       - ignore-for-release
     authors:
       - dependabot[bot]
