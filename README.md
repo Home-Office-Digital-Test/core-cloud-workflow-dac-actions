@@ -6,3 +6,5 @@ Some bug fixing
 More fixing
 
 New feature woo
+
+More changes
