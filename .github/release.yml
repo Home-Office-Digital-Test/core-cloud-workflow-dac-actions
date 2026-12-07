@@ -1,0 +1,21 @@
+# .github/release.yml
+
+changelog:
+  exclude:
+    labels:
+      - skip-release
+      - ignore-for-release
+    authors:
+      - dependabot[bot]
+  categories:
+    - title: Breaking Changes 🛠
+      labels:
+        - major
+        - breaking-change
+    - title: New Features 🎉
+      labels:
+        - minor
+        - enhancement
+    - title: Fixes and Other Changes
+      labels:
+        - "*"
